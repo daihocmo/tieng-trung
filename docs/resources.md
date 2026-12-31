@@ -5,6 +5,7 @@
 ### Pinyin
 
 - [Hướng dẫn học Pinyin 30p](https://www.youtube.com/watch?v=XbZ8qqNi_sQ).
+- [One Tone Off](https://zigrove.com/learn/one-tone-off.html) - Nghe và phân biệt ba cặp từ chỉ khác nhau về thanh điệu, như 汤 (tāng, canh) và 糖 (táng, đường). Có thể nghe lại cả hai từ sau khi chọn đáp án. Hướng dẫn bằng tiếng Anh, miễn phí, không cần tài khoản.
 
 ### Chữ Hán
 
